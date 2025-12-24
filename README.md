@@ -58,7 +58,7 @@ Metric-synthesis-engine/
 ### Prerequisites
 
 * Python 3.10 or higher
-* Google Cloud API Key (Gemini)
+* [Google AI Studio API Key](https://aistudio.google.com/app/apikey)
 * Docker (Optional, for containerised execution)
 
 ### Steps
@@ -103,7 +103,7 @@ Metric-synthesis-engine/
     copy .env.example .env
     ```
     
-    
+
 
     Open `.env` in your text editor and add your API key:
     ```text
