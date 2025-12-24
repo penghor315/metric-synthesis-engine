@@ -1,0 +1,10 @@
+# Secrets
+.env
+
+# Python artifacts
+__pycache__/
+.venv/
+.DS_Store
+
+# Logs
+reports/pipeline.log
